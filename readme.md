@@ -1,6 +1,10 @@
-# Gerenciador Transacional Simples (Modernized)
+# Gerenciador Transacional Simples
 
-Um gerenciador financeiro minimalista e de alta performance, construído com tecnologias modernas.
+Gerenciador financeiro com API GraphQL em Node.js e cliente React com Relay. Registra receitas e despesas e mostra o resumo do saldo.
+
+**[Ver no ar](https://gerenciador-transacional-simples.vercel.app)**
+
+> Os dados ficam em memória e se perdem quando o servidor reinicia.
 
 ## 🚀 Tecnologias
 
@@ -25,6 +29,7 @@ Um gerenciador financeiro minimalista e de alta performance, construído com tec
 
 1.  **Backend**:
     ```bash
+    git clone https://github.com/alessandrolsdev/gerenciador-transacional-simples.git
     cd gerenciador-transacional-simples
     npm install
     npm start
@@ -42,7 +47,7 @@ Um gerenciador financeiro minimalista e de alta performance, construído com tec
 
 ## 🏗️ Arquitetura
 
-O projeto segue padrões seniores de separação de responsabilidades e clean code.
+O projeto separa interface, definição da API e regras de negócio.
 
 ### Frontend (`frontend/client/src`)
 - **`components/ui`**: Componentes base reutilizáveis (Card, Button, Input) sem lógica de negócio.
@@ -74,7 +79,8 @@ O projeto está configurado para deploy "monorepo" no Vercel (Frontend + Backend
 
 ## 📝 Comandos Úteis
 
-- `npm start` (Raiz): Inicia o Backend desenvolviment (porta 4000).
+- `npm start` (Raiz): Inicia o backend (porta 4000).
+- `npm test` (Raiz): Testa os resolvers com Jest.
 - `npm start` (Frontend): Inicia o Frontend (porta 3000, com proxy).
 - `npm run relay`: Regenera os artefatos do Relay após mudanças no schema.
 
